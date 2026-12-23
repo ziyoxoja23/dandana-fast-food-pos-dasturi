@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Dandana POS 3",
+  "version": "3.1.0",
+  "identifier": "uz.dandana.pos3",
+  "build": { "frontendDist": "shell", "beforeBuildCommand": "npm --prefix web run build" },
+  "app": { "windows": [], "security": { "csp": null } },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.png", "icons/icon.ico"] }
+}

@@ -1,0 +1,9 @@
+target/
+node_modules/
+dist/
+dist-site/
+*.db
+*.db-wal
+*.db-shm
+backups/
+src-tauri/gen/

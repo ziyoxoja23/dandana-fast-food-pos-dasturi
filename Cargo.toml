@@ -1,0 +1,12 @@
+[workspace]
+members = ["server", "src-tauri"]
+default-members = ["server"]
+resolver = "3"
+
+# Argon2 optimallashtirilmasa PIN tekshiruvi juda sekin ishlaydi.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+strip = true
+lto = "thin"

@@ -1,0 +1,21 @@
+[package]
+name = "dandana-server"
+version = "3.1.0"
+edition = "2024"
+
+[lib]
+name = "dandana_server"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+argon2 = { version = "0.5", features = ["std"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+rust-embed = { version = "8", features = ["debug-embed"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
